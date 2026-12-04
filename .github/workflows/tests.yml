@@ -23,10 +23,10 @@ jobs:
           run: npm test
 
         - name: Construire l'application
-        - run: npm run build
+          run: npm run build
 
         - name: Conserver l'artefact
-        - uses: actions/upload-artifact@v7
+          uses: actions/upload-artifact@v7
           with:
             name: task-manager-web
             path: dist/ 
